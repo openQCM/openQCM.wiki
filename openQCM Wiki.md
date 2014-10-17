@@ -1,4 +1,4 @@
-# openQCM - Software Wiki
+# openQCM - Java Software Wiki
 ![openQCM-hardware](https://dl.dropboxusercontent.com/u/51833595/openQCM-hw.jpg)
 
 ## Overview
