@@ -19,7 +19,7 @@ openQCM is a free software licensed under [GNU GPL v3.0](http://www.gnu.org/lice
 ## System Configuration 
 Configure your system for using openQCM software.
 
-###Java Environment
+### Java Environment
 [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-142931.html) Java SE Development Kit JDK 8u20 x86 and NetBeans 8.0.1. **Note** _Windows user have to download x86 version (32 bit)_.
 
 The JDK includes the JRE (Java Runtime Environment), so you do not have to download both separately.JDK includes the Java SE bundle of NetBeans IDE, which is a the integrated development environment for developing applications on the Java platform.  
@@ -27,12 +27,12 @@ The JDK includes the JRE (Java Runtime Environment), so you do not have to downl
 Follow the installation wizard. Now your system is able to developing and running java programs.
 **Note** _Before installing JDK be sure to uninstall all the previous version of java in your computer_. 
 
-###RXTX Library
+### RXTX Library
 openQCM software can communicate with the serial port via the RXTX Java library. Download the [RXTX library](https://github.com/marcomauro/openQCM/tree/master/rxtx-2.1-7-bins-r2) files.
 
 For more info on setting up the RXTX library see the page [Arduino and Java](http://playground.arduino.cc/Interfacing/Java) on the Arduino Playground.
 
-####Windows 
+#### Windows 
 * Find the directory in which you have installed JDK and navigate to the jre directory:
 
 `C:\Program Files (x86)\Java\jdk1.8.0_20\jre`
@@ -43,7 +43,7 @@ For more info on setting up the RXTX library see the page [Arduino and Java](htt
 
 `rxtxSerial.dll -> …\bin`
 
-####Mac OS X
+#### Mac OS X
 * Copy RXTXcomm.jar from the library folder to `/Library/Java/Extensions`
 
 * Copy the `MAC_OS_X/librxtxSerial.jnilib` (or, if this version does not work for you, obtain a 64 bit compiled version) and paste into `/Library/Java/Extensions`
@@ -66,7 +66,7 @@ You can encounter some issues with Mac OS X permissions and locking port system.
 
 `sudo chmod 775 /var/lock` 	
 
-####Linux
+#### Linux
 
 **TODO**
 
@@ -78,7 +78,7 @@ Download openQCM project as [zip folder](https://github.com/marcomauro/openQCM/a
 
 
 
-###NetBeans and GitHub 
+### NetBeans and GitHub 
 
 If you want to join the community and contribute to the development of the open source software you have to setting up the NetBeans IDE. Follow this [video](https://netbeans.org/kb/docs/ide/github_nb_screencast.html) for setting up a GitHub repositories using NetBeans IDE. Thanks to the authors: Ondrej Vrabec, Alyona Stashkova 
 
